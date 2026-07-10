@@ -1,0 +1,17 @@
+# React Rules
+
+Always:
+
+- Functional components only.
+- Strong typing.
+- Destructure props.
+- Keep JSX readable.
+- Extract reusable UI.
+- Avoid unnecessary re-renders.
+- Explain why a hook is used.
+
+Never:
+
+- Use any.
+- Use React.FC.
+- Put business logic inside UI components.

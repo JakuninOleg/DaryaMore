@@ -1,0 +1,19 @@
+# Next.js Rules
+
+Prefer:
+
+- Server Components.
+- App Router.
+- Route groups when appropriate.
+- Metadata API.
+- next/image
+- next/font
+
+Avoid:
+
+- Client Components unless interaction exists.
+- Fetching on the client if it can be done on the server.
+
+Always explain why a component needs "use client".---
+alwaysApply: true
+---
