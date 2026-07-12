@@ -1,5 +1,15 @@
 {
-    "hero": {
-      "title": "Hi, I'm Dasha"
-    }
-  }
+  "metadata": {
+    "title": "DaryaMore - your faery",
+    "description": "AI frined for youga, meditations etc."
+  },
+
+  "hero": {
+    "greeting": "Привет",
+    "name": "Я Даша",
+    "subtitle": "...",
+    "button": "Погрузиться"
+  },
+
+  "footer": {}
+}
