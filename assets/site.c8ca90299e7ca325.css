@@ -143,7 +143,7 @@ footer nav { font-size:clamp(14px,1.13vw,18px) }
 .circle-next img { height:100%; max-height:30vw; align-self:center }
 .booking-main { display:grid; grid-template-columns:43% 57%; background:#fff6ee }
 .booking-photo { height:100%; min-height:0; max-height:none; object-position:50% 50% }
-.booking-copy { align-self:center; padding:clamp(52px,5.2vw,90px) var(--edge) clamp(55px,5.2vw,90px) 6.15vw; max-width:1030px }
+.booking-copy { align-self:center; padding:clamp(52px,5.2vw,90px) var(--edge) clamp(55px,5.2vw,90px) 6.15vw }
 .booking-copy h1 { font-size:clamp(52px,5.4vw,91px); margin-bottom:.32em; line-height:1 }
 .booking-copy>p:first-of-type { max-width:31em; font-size:clamp(17px,1.35vw,22px) }
 fieldset { margin:34px 0 28px; min-width:0 }
