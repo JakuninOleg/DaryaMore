@@ -1,14 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" rx="15" fill="#fff5e7"/>
-  <g fill="#a8621f">
-    <path d="M32 1Q38 7 32 12Q26 7 32 1ZM22 4Q29 5 30 12Q23 11 22 4ZM42 4Q35 5 34 12Q41 11 42 4Z"/>
-    <path d="M20 6C-4 14 -2 48 19 56C1 43 2 21 20 6ZM44 6C68 14 66 48 45 56C63 43 62 21 44 6Z"/>
-  </g>
-  <g fill="#68381e">
-    <path d="M36 14C19 10 20 29 10 36C25 36 22 19 36 14Z"/>
-    <path d="M12 45C11 37 22 36 24 28C28 15 37 11 40 17C41 20 42 21 46 24L44 27L45 30L44 32Q45 36 38 37Q39 40 45 42Q37 42 34 35L41 33L41 30L40 28L42 25C39 23 38 15 35 18C28 23 34 36 22 40Z"/>
-    <path d="M16 45Q32 47 48 45Q45 60 32 61Q19 60 16 45Z"/>
-    <path d="M32 23Q36 24 38 21Q37 26 32 23Z"/>
-  </g>
-  <path d="M18 42Q32 39 46 42Q32 44 18 42Z" fill="#b8792b"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#ffead5"/><g stroke="#984124" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M32 46Q12 30 32 9Q52 30 32 46ZM32 46Q13 46 8 21Q19 22 23 28M32 46Q51 46 56 21Q45 22 41 28M15 49Q32 58 49 49"/></g></svg>
